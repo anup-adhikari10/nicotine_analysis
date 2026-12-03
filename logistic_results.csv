@@ -1,0 +1,16 @@
+"Variable","Adj. OR","95% CI Lo","95% CI Hi","p-value"
+"(Intercept)",0,0,0,0
+"nicotineCigarettes only",3.08,2.6,3.65,2.75e-38
+"nicotineE-cigarettes only",2.2,1.64,2.92,6.82e-08
+"nicotineBoth",3.11,2.33,4.09,2.3e-15
+"age26-34",1.88,1.33,2.69,4e-04
+"age35-49",4.27,3.19,5.8,2.05e-21
+"age50-64",11.85,8.78,16.24,3.75e-56
+"age65+",22.41,16.76,30.49,1.56e-92
+"sexFemale",1.39,1.21,1.6,5.25e-06
+"raceNon-Hispanic Black",0.55,0.43,0.7,1.82e-06
+"raceHispanic",0.45,0.35,0.57,1.69e-10
+"raceNon-Hispanic Asian",0,0,0,0.94
+"raceOther non-Hispanic",0.87,0.68,1.1,0.268
+"povertyBelow poverty line",2.49,2.07,2.98,4.99e-23
+"povertyUp to 2× poverty line",2.07,1.75,2.44,1.69e-17
